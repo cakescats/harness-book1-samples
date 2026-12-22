@@ -1,6 +1,6 @@
 {
   "env": {
-    "vars": { "ANTHROPIC_API_KEY": "ВАШ_КЛЮЧ" }
+    "vars": { "ANTHROPIC_API_KEY": "ваш_ключ" }
   },
   "agents": {
     "defaults": {
