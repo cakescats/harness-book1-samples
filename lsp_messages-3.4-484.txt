@@ -1,0 +1,25 @@
+// Клиент -> Сервер
+{
+  "jsonrpc": "2.0",
+  "id": 1,
+  "method": "initialize",
+  "params": {
+    "rootUri": "file:///home/user/my-project",
+    "capabilities": {
+      "textDocument": { "hover": {}, "definition": {} }
+    }
+  }
+}
+
+// Сервер -> Клиент
+{
+  "jsonrpc": "2.0",
+  "id": 1,
+  "result": {
+    "capabilities": {
+      "hoverProvider": true,
+      "definitionProvider": true,
+      "diagnosticProvider": { "interFileDependencies": true }
+    }
+  }
+}

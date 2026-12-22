@@ -1,0 +1,24 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "required": ["features"],
+  "properties": {
+    "features": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "behavior", "verification", "state"],
+        "properties": {
+          "id": { "type": "string" },
+          "behavior": { "type": "string" },
+          "verification": { "type": "string" },
+          "state": {
+            "type": "string",
+            "enum": ["not_started", "active", "failed", "passing"]
+          },
+          "evidence": { "type": "string" }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,19 @@
+// Сервер -> Клиент, уведомление без id
+{
+  "jsonrpc": "2.0",
+  "method": "textDocument/publishDiagnostics",
+  "params": {
+    "uri": "file:///home/user/my-project/app.py",
+    "diagnostics": [
+      {
+        "range": {
+          "start": { "line": 14, "character": 4 },
+          "end":   { "line": 14, "character": 17 }
+        },
+        "severity": 1,
+        "message": "Undefined name 'calculat_total'",
+        "source": "pyright"
+      }
+    ]
+  }
+}

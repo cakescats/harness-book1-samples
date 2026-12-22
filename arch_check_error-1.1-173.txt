@@ -1,0 +1,4 @@
+ERROR: Найден прямой импорт 'fs' в src/renderer/App.tsx:12
+WHY: Процесс рендеринга не имеет доступа к Node.js API по соображениям безопасности
+FIX: Перенесите файловые операции в src/preload/file-ops.ts
+     и вызовите через window.api.readFile()

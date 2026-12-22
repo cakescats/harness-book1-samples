@@ -1,0 +1,13 @@
+{
+  "agent": {
+    "plan": {
+      "temperature": 0.1,
+      "model": "anthropic/claude-haiku-4-5"
+    },
+    "quick-thinker": {
+      "description": "Быстрые рассуждения с ограниченным числом шагов",
+      "prompt": "Ты быстро мыслящий помощник. Решай задачи с минимумом шагов.",
+      "steps": 5
+    }
+  }
+}

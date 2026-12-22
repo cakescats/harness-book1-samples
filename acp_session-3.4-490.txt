@@ -1,0 +1,22 @@
+// 1. Клиент -> Агент: инициализация
+{
+  "jsonrpc": "2.0",
+  "id": 1,
+  "method": "initialize",
+  "params": { "protocolVersion": 1 }
+}
+
+// 2. Клиент -> Агент: создание сессии
+{
+  "jsonrpc": "2.0",
+  "id": 2,
+  "method": "session/new",
+  "params": { "cwd": "/home/user/my-project", "mcpServers": [] }
+}
+
+// Агент -> Клиент: идентификатор сессии
+{
+  "jsonrpc": "2.0",
+  "id": 2,
+  "result": { "sessionId": "session_12345" }
+}

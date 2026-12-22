@@ -1,0 +1,14 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "agent": {
+    "backend-dev": {
+      "description": "Реализует бэкенд-логику по согласованному плану",
+      "mode": "all",
+      "model": "anthropic/claude-sonnet-5",
+      "permission": {
+        "edit": "allow",
+        "bash": "allow"
+      }
+    }
+  }
+}

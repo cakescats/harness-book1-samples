@@ -1,0 +1,6 @@
+/init
+/plan
+/review
+/status
+/mcp
+/goal

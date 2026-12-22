@@ -1,0 +1,16 @@
+company_name: "TechAnalytics"
+goal: "Мониторинг рынка ИИ и написание еженедельных дайджестов"
+budget_limit_usd: 50.00
+employees:
+  - role: "CEO"
+    model: "claude-sonnet-5"
+    reports_to: "human"
+
+  - role: "Market_Researcher"
+    import: "agency-agents/researcher/v2"  # Импорт готового промпта и тулов
+    reports_to: "CEO"
+    tools: ["web_search", "read_files"]
+
+  - role: "Content_Writer"
+    import: "agency-agents/writer/tech"
+    reports_to: "CEO"

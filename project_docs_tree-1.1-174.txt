@@ -1,0 +1,13 @@
+project/
+├── AGENTS.md
+├── ARCHITECTURE.md
+├── docs/
+│   ├── architecture/
+│   │   ├── layers.md
+│   │   ├── dependencies.md
+│   │   └── boundaries.md
+│   └── …
+├── scripts/
+│   └── check-architecture.sh
+├── src/
+└── tests/

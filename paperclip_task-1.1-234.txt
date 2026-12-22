@@ -1,0 +1,11 @@
+  - POST /documents
+  - accept PDF
+  - validate MIME type
+  - save file
+  - return document_id
+  - add pytest coverage
+
+Definition of done:
+  - tests pass
+  - no existing tests broken
+  - API documented

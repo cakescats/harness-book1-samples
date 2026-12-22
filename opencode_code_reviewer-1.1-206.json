@@ -1,0 +1,14 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "agent": {
+    "code-reviewer": {
+      "description": "Проверяет код на соответствие практикам и потенциальные проблемы",
+      "mode": "subagent",
+      "model": "anthropic/claude-sonnet-5",
+      "prompt": "Ты код-ревьюер. Фокус – безопасность, производительность, поддерживаемость.",
+      "permission": {
+        "edit": "deny"
+      }
+    }
+  }
+}

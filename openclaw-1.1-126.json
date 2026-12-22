@@ -1,0 +1,23 @@
+{
+  "env": {
+    "vars": { "ANTHROPIC_API_KEY": "ВАШ_КЛЮЧ" }
+  },
+  "agents": {
+    "defaults": {
+      "model": { "primary": "anthropic/claude-sonnet-5" },
+      "sandbox": {
+        "mode": "all",
+        "backend": "docker",
+        "prune": { "idleHours": 24 }
+      }
+    }
+  },
+  "channels": {
+    "telegram": {
+      "enabled": true,
+      "botToken": "7890123456:AAFx...ваш_токен",
+      "dmPolicy": "allowlist",
+      "allowFrom": ["123456789"]
+    }
+  }
+}

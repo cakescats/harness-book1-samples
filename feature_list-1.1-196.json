@@ -1,0 +1,28 @@
+{
+  "features": [
+    {
+      "id": "F01",
+      "behavior": "Пользователь может зарегистрироваться",
+      "verification": "pytest tests/test_registration.py -q",
+      "state": "passing"
+    },
+    {
+      "id": "F02",
+      "behavior": "Пользователь может войти в систему",
+      "verification": "pytest tests/test_login.py -q",
+      "state": "active"
+    },
+    {
+      "id": "F03",
+      "behavior": "Пользователь может восстановить пароль",
+      "verification": "pytest tests/test_password_reset.py -q",
+      "state": "not_started"
+    },
+    {
+      "id": "F04",
+      "behavior": "Пользователь может изменить пароль",
+      "verification": "pytest tests/test_change_password.py -q",
+      "state": "not_started"
+    }
+  ]
+}

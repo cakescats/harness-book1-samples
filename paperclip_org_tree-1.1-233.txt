@@ -1,0 +1,9 @@
+DocumentAI
+│
+└── CEO
+    ├── CTO
+    │   ├── Backend Developer – Claude Code
+    │   └── Frontend Developer – Codex
+    │
+    └── Marketing
+        └── Researcher – OpenCode

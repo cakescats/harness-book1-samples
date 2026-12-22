@@ -1,0 +1,38 @@
+// Клиент -> Агент: пользовательский промпт с файлом в контексте
+{
+  "jsonrpc": "2.0",
+  "id": 3,
+  "method": "session/prompt",
+  "params": {
+    "sessionId": "session_12345",
+    "prompt": [
+      { "type": "text", "text": "Отрефактори эту функцию" },
+      { "type": "resource_link", "uri": "file:///src/main.py", "name": "main.py", "mimeType": "text/x-python" }
+    ]
+  }
+}
+
+// Агент -> Клиент: потоковые события по ходу работы (без id, это уведомления)
+{
+  "jsonrpc": "2.0",
+  "method": "session/update",
+  "params": {
+    "sessionId": "session_12345",
+    "update": {
+      "sessionUpdate": "agent_thought_chunk",
+      "content": { "type": "text", "text": "Смотрю на сигнатуру функции..." }
+    }
+  }
+}
+
+{
+  "jsonrpc": "2.0",
+  "method": "session/update",
+  "params": {
+    "sessionId": "session_12345",
+    "update": {
+      "sessionUpdate": "agent_message_chunk",
+      "content": { "type": "text", "text": "Вынес проверку входных данных в отдельную функцию." }
+    }
+  }
+}

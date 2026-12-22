@@ -1,0 +1,5 @@
+Name: Developer
+Role: Software Engineer
+Adapter: Claude Code
+Working directory: ~/projects/document-ai
+Monthly budget: $50

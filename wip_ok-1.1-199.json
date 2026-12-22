@@ -1,0 +1,7 @@
+{
+  "features": [
+    { "id": "F01", "state": "passing" },
+    { "id": "F02", "state": "active" },
+    { "id": "F03", "state": "not_started" }
+  ]
+}

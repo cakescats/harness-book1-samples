@@ -1,0 +1,14 @@
+{
+  "agent": {
+    "build": {
+      "permission": {
+        "bash": {
+          "*": "ask",
+          "git status *": "allow",
+          "git push": "ask"
+        },
+        "edit": "ask"
+      }
+    }
+  }
+}

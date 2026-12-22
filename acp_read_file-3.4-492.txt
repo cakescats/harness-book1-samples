@@ -1,0 +1,14 @@
+// Агент -> Клиент: запрос прочитать файл
+{
+  "jsonrpc": "2.0",
+  "id": 4,
+  "method": "fs/read_text_file",
+  "params": { "sessionId": "session_12345", "path": "/src/main.py" }
+}
+
+// Клиент -> Агент: содержимое файла
+{
+  "jsonrpc": "2.0",
+  "id": 4,
+  "result": { "content": "def process(data):\n    return data.strip()\n" }
+}

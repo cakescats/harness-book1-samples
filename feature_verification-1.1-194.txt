@@ -1,0 +1,3 @@
+F01: User Registration
+Verification: curl -s -o /dev/null -w '%{http_code}' -X POST http://localhost:3000/api/register -H 'Content-Type: application/json' -d '{"email":"test@example.com","password":"123456"}' | grep -q 201
+State: passing
