@@ -12,10 +12,10 @@
 
 - Это учебные примеры: они показывают идею и не готовы для продакшна.
 - Часть файлов — фрагменты, которые в книге дополняют соседние листинги. Отдельно они не запускаются.
-- Без ключей и доступа к моделям работают, например, `swarm-3.4-518.py --offline`, `multi_agent_system-3.4-502.py`, `eval_framework-3.6-569.py`, `agent_runtime-3.3-401.py`.
+- Без ключей и доступа к моделям работают, например, `swarm-3.4-518.py --offline`, `multi_agent_system-3.4-501.py`, `eval_framework-3.6-568.py`, `agent_runtime-3.3-401.py`.
 - Остальным нужны ключи в переменных окружения: `ANTHROPIC_API_KEY`, `OPENAI_API_KEY` или `DEEPSEEK_API_KEY`.
 - `vulnerable_calculator-3.1-357.py` уязвим намеренно: это пример атаки. Не запускайте его на чужих данных.
-- `check_dangerous_command-1.1-203.sh` ловит только несколько точных шаблонов и не заменяет настоящую защиту.
+- `check_dangerous_command-1.1-202.sh` ловит только несколько точных шаблонов и не заменяет настоящую защиту.
 
 ### Пример с CopilotKit (с. 107–116)
 
@@ -47,7 +47,7 @@
 | [intent_anchor_window-1.1-101.py](intent_anchor_window-1.1-101.py) | 101–102 |
 | [production_harness-1.1-102.py](production_harness-1.1-102.py) | 102–104 |
 | [research_agent_graph-1.1-107.py](research_agent_graph-1.1-107.py) | 107–108 |
-| [langgraph_dev-1.1-109.sh](langgraph_dev-1.1-109.sh) | 109 |
+| [langgraph_dev-1.1-108.sh](langgraph_dev-1.1-108.sh) | 108–109 |
 | [langgraph-1.1-109.json](langgraph-1.1-109.json) | 109 |
 | [layout-1.1-109.tsx](layout-1.1-109.tsx) | 109–110 |
 | [page-1.1-110.tsx](page-1.1-110.tsx) | 110 |
@@ -59,84 +59,84 @@
 | [run_agent-1.1-114.sh](run_agent-1.1-114.sh) | 114 |
 | [main-1.1-114.py](main-1.1-114.py) | 114–115 |
 | [route-1.1-115.ts](route-1.1-115.ts) | 115 |
-| [multi_agent_layout-1.1-116.tsx](multi_agent_layout-1.1-116.tsx) | 116 |
-| [multi_agent_main-1.1-116.py](multi_agent_main-1.1-116.py) | 116 |
-| [openclaw_quickstart-1.1-122.sh](openclaw_quickstart-1.1-122.sh) | 122 |
-| [openclaw_install-1.1-126.sh](openclaw_install-1.1-126.sh) | 126 |
-| [openclaw_status-1.1-126.sh](openclaw_status-1.1-126.sh) | 126 |
-| [openclaw_config_edit-1.1-127.sh](openclaw_config_edit-1.1-127.sh) | 127 |
-| [openclaw-1.1-127.json](openclaw-1.1-127.json) | 127 |
-| [openclaw_restart-1.1-127.sh](openclaw_restart-1.1-127.sh) | 127 |
-| [devops_soul-1.1-128.md](devops_soul-1.1-128.md) | 128 |
-| [docker_skill-1.1-129.md](docker_skill-1.1-129.md) | 129–130 |
-| [openclaw_skills_list-1.1-130.sh](openclaw_skills_list-1.1-130.sh) | 130 |
-| [docker_skill_output-1.1-130.txt](docker_skill_output-1.1-130.txt) | 130 |
-| [hermes_setup-1.1-135.sh](hermes_setup-1.1-135.sh) | 135 |
-| [codeguard_soul-1.1-135.md](codeguard_soul-1.1-135.md) | 135–136 |
-| [security_alert_skill-1.1-136.md](security_alert_skill-1.1-136.md) | 136–137 |
-| [hermes_tools-1.1-138.sh](hermes_tools-1.1-138.sh) | 138 |
-| [hermes_run-1.1-138.sh](hermes_run-1.1-138.sh) | 138 |
-| [loop_guard_proxy-1.1-146.py](loop_guard_proxy-1.1-146.py) | 146–149 |
-| [agents_md_bad_example-1.1-150.md](agents_md_bad_example-1.1-150.md) | 150–151 |
-| [session_exit_checklist-1.1-153.md](session_exit_checklist-1.1-153.md) | 153 |
-| [context7_flow-1.1-155.txt](context7_flow-1.1-155.txt) | 155 |
-| [codex_slash_commands-1.1-170.txt](codex_slash_commands-1.1-170.txt) | 170–172 |
-| [arch_check-1.1-174.sh](arch_check-1.1-174.sh) | 174 |
-| [arch_check_error-1.1-175.txt](arch_check_error-1.1-175.txt) | 175 |
-| [project_docs_tree-1.1-175.txt](project_docs_tree-1.1-175.txt) | 175 |
-| [architecture_rules-1.1-175.md](architecture_rules-1.1-175.md) | 175–176 |
-| [claude_code_install-1.1-180.sh](claude_code_install-1.1-180.sh) | 180 |
-| [claude_md-1.1-181.md](claude_md-1.1-181.md) | 181 |
-| [claude_task-1.1-181.sh](claude_task-1.1-181.sh) | 181 |
-| [gemini_long_context-1.1-182.md](gemini_long_context-1.1-182.md) | 182–184 |
-| [codex_subagents_tree-1.1-185.txt](codex_subagents_tree-1.1-185.txt) | 185 |
-| [harness_files_tree-1.1-189.txt](harness_files_tree-1.1-189.txt) | 189 |
-| [agents_md-1.1-189.md](agents_md-1.1-189.md) | 189–190 |
-| [feature_item-1.1-190.json](feature_item-1.1-190.json) | 190–191 |
-| [progress-1.1-191.md](progress-1.1-191.md) | 191 |
-| [init-1.1-191.sh](init-1.1-191.sh) | 191–192 |
-| [feature_list_schema-1.1-192.json](feature_list_schema-1.1-192.json) | 192–193 |
-| [session_handoff-1.1-193.md](session_handoff-1.1-193.md) | 193–194 |
-| [work_rules-1.1-195.md](work_rules-1.1-195.md) | 195 |
-| [feature_verification-1.1-196.txt](feature_verification-1.1-196.txt) | 196 |
-| [feature_list-1.1-197.json](feature_list-1.1-197.json) | 197–198 |
-| [wip_rules-1.1-198.md](wip_rules-1.1-198.md) | 198–199 |
-| [check_wip-1.1-199.sh](check_wip-1.1-199.sh) | 199–200 |
-| [wip_ok-1.1-200.json](wip_ok-1.1-200.json) | 200 |
-| [check_wip_run-1.1-200.sh](check_wip_run-1.1-200.sh) | 200 |
-| [wip_ok_output-1.1-200.txt](wip_ok_output-1.1-200.txt) | 200 |
-| [wip_violation-1.1-200.json](wip_violation-1.1-200.json) | 200–201 |
-| [wip_violation_output-1.1-201.txt](wip_violation_output-1.1-201.txt) | 201 |
-| [feature_status-1.1-201.txt](feature_status-1.1-201.txt) | 201 |
-| [claude_hooks_settings-1.1-203.json](claude_hooks_settings-1.1-203.json) | 203 |
-| [check_dangerous_command-1.1-203.sh](check_dangerous_command-1.1-203.sh) | 203–204 |
-| [claude_permissions-1.1-204.json](claude_permissions-1.1-204.json) | 204–205 |
-| [opencode_code_reviewer-1.1-207.json](opencode_code_reviewer-1.1-207.json) | 207–208 |
-| [opencode_backend_dev-1.1-208.json](opencode_backend_dev-1.1-208.json) | 208–209 |
-| [opencode_plan_agent-1.1-210.json](opencode_plan_agent-1.1-210.json) | 210–211 |
-| [opencode_bash_permissions-1.1-211.json](opencode_bash_permissions-1.1-211.json) | 211 |
-| [claude_swarm_rules-1.1-223.md](claude_swarm_rules-1.1-223.md) | 223–224 |
-| [claude_researcher_agent-1.1-224.md](claude_researcher_agent-1.1-224.md) | 224 |
-| [opencode_researcher_agent-1.1-224.md](opencode_researcher_agent-1.1-224.md) | 224–225 |
-| [codex_researcher_agent-1.1-225.toml](codex_researcher_agent-1.1-225.toml) | 225 |
-| [claude_parallel_run-1.1-225.sh](claude_parallel_run-1.1-225.sh) | 225–226 |
-| [paperclip_onboard-1.1-229.sh](paperclip_onboard-1.1-229.sh) | 229 |
-| [paperclip_from_source-1.1-229.sh](paperclip_from_source-1.1-229.sh) | 229 |
-| [paperclip_employee-1.1-230.txt](paperclip_employee-1.1-230.txt) | 230 |
-| [paperclip_company-1.1-230.yaml](paperclip_company-1.1-230.yaml) | 230–231 |
-| [paperclip_requirements-1.1-232.txt](paperclip_requirements-1.1-232.txt) | 232 |
-| [paperclip_hierarchy-1.1-233.txt](paperclip_hierarchy-1.1-233.txt) | 233 |
-| [paperclip_org_tree-1.1-234.txt](paperclip_org_tree-1.1-234.txt) | 234 |
-| [paperclip_task-1.1-235.txt](paperclip_task-1.1-235.txt) | 235 |
-| [paperclip_workflow-1.1-236.txt](paperclip_workflow-1.1-236.txt) | 236 |
+| [multi_agent_layout-1.1-115.tsx](multi_agent_layout-1.1-115.tsx) | 115 |
+| [multi_agent_main-1.1-115.py](multi_agent_main-1.1-115.py) | 115 |
+| [openclaw_quickstart-1.1-121.sh](openclaw_quickstart-1.1-121.sh) | 121 |
+| [openclaw_install-1.1-125.sh](openclaw_install-1.1-125.sh) | 125 |
+| [openclaw_status-1.1-125.sh](openclaw_status-1.1-125.sh) | 125 |
+| [openclaw_config_edit-1.1-126.sh](openclaw_config_edit-1.1-126.sh) | 126 |
+| [openclaw-1.1-126.json](openclaw-1.1-126.json) | 126 |
+| [openclaw_restart-1.1-126.sh](openclaw_restart-1.1-126.sh) | 126 |
+| [devops_soul-1.1-127.md](devops_soul-1.1-127.md) | 127 |
+| [docker_skill-1.1-127.md](docker_skill-1.1-127.md) | 127–129 |
+| [openclaw_skills_list-1.1-129.sh](openclaw_skills_list-1.1-129.sh) | 129 |
+| [docker_skill_output-1.1-129.txt](docker_skill_output-1.1-129.txt) | 129 |
+| [hermes_setup-1.1-134.sh](hermes_setup-1.1-134.sh) | 134 |
+| [codeguard_soul-1.1-134.md](codeguard_soul-1.1-134.md) | 134–135 |
+| [security_alert_skill-1.1-135.md](security_alert_skill-1.1-135.md) | 135–136 |
+| [hermes_tools-1.1-137.sh](hermes_tools-1.1-137.sh) | 137 |
+| [hermes_run-1.1-137.sh](hermes_run-1.1-137.sh) | 137 |
+| [loop_guard_proxy-1.1-145.py](loop_guard_proxy-1.1-145.py) | 145–148 |
+| [agents_md_bad_example-1.1-149.md](agents_md_bad_example-1.1-149.md) | 149–150 |
+| [session_exit_checklist-1.1-152.md](session_exit_checklist-1.1-152.md) | 152 |
+| [context7_flow-1.1-154.txt](context7_flow-1.1-154.txt) | 154 |
+| [codex_slash_commands-1.1-169.txt](codex_slash_commands-1.1-169.txt) | 169–171 |
+| [arch_check-1.1-173.sh](arch_check-1.1-173.sh) | 173 |
+| [arch_check_error-1.1-174.txt](arch_check_error-1.1-174.txt) | 174 |
+| [project_docs_tree-1.1-174.txt](project_docs_tree-1.1-174.txt) | 174 |
+| [architecture_rules-1.1-174.md](architecture_rules-1.1-174.md) | 174–175 |
+| [claude_code_install-1.1-179.sh](claude_code_install-1.1-179.sh) | 179 |
+| [claude_md-1.1-180.md](claude_md-1.1-180.md) | 180 |
+| [claude_task-1.1-180.sh](claude_task-1.1-180.sh) | 180 |
+| [gemini_long_context-1.1-181.md](gemini_long_context-1.1-181.md) | 181–183 |
+| [codex_subagents_tree-1.1-184.txt](codex_subagents_tree-1.1-184.txt) | 184 |
+| [harness_files_tree-1.1-188.txt](harness_files_tree-1.1-188.txt) | 188 |
+| [agents_md-1.1-188.md](agents_md-1.1-188.md) | 188–189 |
+| [feature_item-1.1-189.json](feature_item-1.1-189.json) | 189–190 |
+| [progress-1.1-190.md](progress-1.1-190.md) | 190 |
+| [init-1.1-190.sh](init-1.1-190.sh) | 190–191 |
+| [feature_list_schema-1.1-191.json](feature_list_schema-1.1-191.json) | 191–192 |
+| [session_handoff-1.1-192.md](session_handoff-1.1-192.md) | 192–193 |
+| [work_rules-1.1-194.md](work_rules-1.1-194.md) | 194 |
+| [feature_verification-1.1-195.txt](feature_verification-1.1-195.txt) | 195 |
+| [feature_list-1.1-196.json](feature_list-1.1-196.json) | 196–197 |
+| [wip_rules-1.1-197.md](wip_rules-1.1-197.md) | 197–198 |
+| [check_wip-1.1-198.sh](check_wip-1.1-198.sh) | 198–199 |
+| [wip_ok-1.1-199.json](wip_ok-1.1-199.json) | 199 |
+| [check_wip_run-1.1-199.sh](check_wip_run-1.1-199.sh) | 199 |
+| [wip_ok_output-1.1-199.txt](wip_ok_output-1.1-199.txt) | 199 |
+| [wip_violation-1.1-199.json](wip_violation-1.1-199.json) | 199–200 |
+| [wip_violation_output-1.1-200.txt](wip_violation_output-1.1-200.txt) | 200 |
+| [feature_status-1.1-200.txt](feature_status-1.1-200.txt) | 200 |
+| [claude_hooks_settings-1.1-202.json](claude_hooks_settings-1.1-202.json) | 202 |
+| [check_dangerous_command-1.1-202.sh](check_dangerous_command-1.1-202.sh) | 202–203 |
+| [claude_permissions-1.1-203.json](claude_permissions-1.1-203.json) | 203–204 |
+| [opencode_code_reviewer-1.1-206.json](opencode_code_reviewer-1.1-206.json) | 206–207 |
+| [opencode_backend_dev-1.1-207.json](opencode_backend_dev-1.1-207.json) | 207–208 |
+| [opencode_plan_agent-1.1-209.json](opencode_plan_agent-1.1-209.json) | 209–210 |
+| [opencode_bash_permissions-1.1-210.json](opencode_bash_permissions-1.1-210.json) | 210 |
+| [claude_swarm_rules-1.1-222.md](claude_swarm_rules-1.1-222.md) | 222–223 |
+| [claude_researcher_agent-1.1-223.md](claude_researcher_agent-1.1-223.md) | 223 |
+| [opencode_researcher_agent-1.1-223.md](opencode_researcher_agent-1.1-223.md) | 223–224 |
+| [codex_researcher_agent-1.1-224.toml](codex_researcher_agent-1.1-224.toml) | 224 |
+| [claude_parallel_run-1.1-224.sh](claude_parallel_run-1.1-224.sh) | 224–225 |
+| [paperclip_onboard-1.1-228.sh](paperclip_onboard-1.1-228.sh) | 228 |
+| [paperclip_from_source-1.1-228.sh](paperclip_from_source-1.1-228.sh) | 228 |
+| [paperclip_employee-1.1-229.txt](paperclip_employee-1.1-229.txt) | 229 |
+| [paperclip_company-1.1-229.yaml](paperclip_company-1.1-229.yaml) | 229–230 |
+| [paperclip_requirements-1.1-231.txt](paperclip_requirements-1.1-231.txt) | 231 |
+| [paperclip_hierarchy-1.1-232.txt](paperclip_hierarchy-1.1-232.txt) | 232 |
+| [paperclip_org_tree-1.1-233.txt](paperclip_org_tree-1.1-233.txt) | 233 |
+| [paperclip_task-1.1-234.txt](paperclip_task-1.1-234.txt) | 234 |
+| [paperclip_workflow-1.1-235.txt](paperclip_workflow-1.1-235.txt) | 235 |
 
 ### 1.4. Свой сервер вместо чужого облака
 
 | Файл | Страницы |
 |---|---|
-| [qwfnfer_setup-1.4-256.sh](qwfnfer_setup-1.4-256.sh) | 256 |
-| [opencode_qwfn-1.4-257.json](opencode_qwfn-1.4-257.json) | 257 |
-| [claude_code_local_model-1.4-257.sh](claude_code_local_model-1.4-257.sh) | 257 |
+| [qwfnfer_setup-1.4-255.sh](qwfnfer_setup-1.4-255.sh) | 255 |
+| [opencode_qwfn-1.4-256.json](opencode_qwfn-1.4-256.json) | 256 |
+| [claude_code_local_model-1.4-256.sh](claude_code_local_model-1.4-256.sh) | 256 |
 
 ### 2.0. Концепция языковых моделей и архитектуры «Трансформер» (вводный раздел части 2)
 
@@ -221,30 +221,30 @@
 | [acp_read_file-3.4-493.txt](acp_read_file-3.4-493.txt) | 493 |
 | [acp_content_blocks-3.4-494.json](acp_content_blocks-3.4-494.json) | 494 |
 | [acp_echo_agent-3.4-495.py](acp_echo_agent-3.4-495.py) | 495–497 |
-| [multi_agent_system-3.4-502.py](multi_agent_system-3.4-502.py) | 502–506 |
+| [multi_agent_system-3.4-501.py](multi_agent_system-3.4-501.py) | 501–505 |
 | [supervisor_worker-3.4-506.py](supervisor_worker-3.4-506.py) | 506–510 |
-| [swarm-3.4-518.py](swarm-3.4-518.py) | 518–524 |
+| [swarm-3.4-518.py](swarm-3.4-518.py) | 518–523 |
 | [langchain_agent-3.4-526.py](langchain_agent-3.4-526.py) | 526 |
 | [langgraph_swarm-3.4-527.py](langgraph_swarm-3.4-527.py) | 527–529 |
 | [subagent_as_tool-3.4-529.py](subagent_as_tool-3.4-529.py) | 529–530 |
 | [deep_agent-3.4-530.py](deep_agent-3.4-530.py) | 530–531 |
-| [ms_agent-3.4-532.py](ms_agent-3.4-532.py) | 532 |
+| [ms_agent-3.4-531.py](ms_agent-3.4-531.py) | 531–532 |
 | [ms_concurrent-3.4-532.py](ms_concurrent-3.4-532.py) | 532–533 |
-| [ms_handoff-3.4-534.py](ms_handoff-3.4-534.py) | 534–535 |
-| [message_broker-3.4-539.py](message_broker-3.4-539.py) | 539–541 |
+| [ms_handoff-3.4-533.py](ms_handoff-3.4-533.py) | 533–535 |
+| [message_broker-3.4-538.py](message_broker-3.4-538.py) | 538–541 |
 
 ### 3.5. Мультимодальные ИИ-агенты
 
 | Файл | Страницы |
 |---|---|
-| [vision_agent-3.5-544.py](vision_agent-3.5-544.py) | 544–546 |
-| [prompt_image_guard-3.5-550.md](prompt_image_guard-3.5-550.md) | 550–551 |
+| [vision_agent-3.5-543.py](vision_agent-3.5-543.py) | 543–545 |
+| [prompt_image_guard-3.5-549.md](prompt_image_guard-3.5-549.md) | 549–550 |
 
 ### 3.6. Концепция Human-in-the-Loop (HITL) и ее необходимость
 
 | Файл | Страницы |
 |---|---|
-| [hitl-3.6-556.py](hitl-3.6-556.py) | 556–561 |
-| [langfuse_tracing-3.6-566.py](langfuse_tracing-3.6-566.py) | 566–567 |
-| [eval_framework-3.6-569.py](eval_framework-3.6-569.py) | 569–573 |
-| [async_agent_checkpoint-3.6-576.py](async_agent_checkpoint-3.6-576.py) | 576–580 |
+| [hitl-3.6-555.py](hitl-3.6-555.py) | 555–560 |
+| [langfuse_tracing-3.6-565.py](langfuse_tracing-3.6-565.py) | 565–566 |
+| [eval_framework-3.6-568.py](eval_framework-3.6-568.py) | 568–572 |
+| [async_agent_checkpoint-3.6-575.py](async_agent_checkpoint-3.6-575.py) | 575–579 |

@@ -10,7 +10,6 @@ def confirm_before_send_node(state: AgentState) -> AgentState:
         return {**state, "summary": "Отменено пользователем"}
     return state
 
-
 graph.add_node("confirm", confirm_before_send_node)
 graph.add_edge("key_points", "confirm")
 app = graph.compile()          # agent.py:app из langgraph.json

@@ -3,10 +3,9 @@
 import asyncio
 
 import acp
-from acp.schema import (
-    AgentMessageChunk, InitializeResponse, NewSessionResponse,
-    PromptResponse, TextContentBlock,
-)
+from acp.schema import AgentMessageChunk, TextContentBlock
+from acp.schema import InitializeResponse, PromptResponse
+from acp.schema import NewSessionResponse
 
 class EchoAgent:
     def __init__(self, connection):

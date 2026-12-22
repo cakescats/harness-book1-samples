@@ -40,12 +40,8 @@ def run_production_harness(prompt: str):
                             "content": safe_result
                         })
                     else:
-                        tool_results.append({
-                            "type": "tool_result",
-                            "tool_use_id": block.id,
-                            "is_error": True,
-                            "content": f"Неизвестный инструмент: {block.name}"
-                        })
+                        tool_results.append(dict(type="tool_result", tool_use_id=block.id,
+                            is_error=True, content=f"Нет инструмента {block.name}"))
 
             messages.append({
                 "role": "user",

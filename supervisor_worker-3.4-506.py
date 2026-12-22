@@ -83,12 +83,8 @@ def run_supervisor(global_task: str):
                             "content": worker_result
                         })
                     else:
-                        tool_results.append({
-                            "type": "tool_result",
-                            "tool_use_id": block.id,
-                            "is_error": True,
-                            "content": f"Неизвестный инструмент: {block.name}"
-                        })
+                        tool_results.append(dict(type="tool_result", tool_use_id=block.id,
+                            is_error=True, content=f"Нет инструмента {block.name}"))
 
             messages.append({
                 "role": "user",

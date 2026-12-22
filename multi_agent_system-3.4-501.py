@@ -94,9 +94,7 @@ class MultiAgentCoordinator:
             if writer_input:
                 writer_messages = [
                     {"role": "system", "content": WRITER_PROMPT},
-                    {"role": "user", "content": writer_input + "\n" + "\n".join(
-                        m["content"] for m in supervisor_messages
-                        if m["content"].startswith("Результат работы RESEARCHER"))},
+                    {"role": "user", "content": writer_input + "\n" + supervisor_messages[-2]["content"]},
                 ]
                 writer_result = call_llm(writer_messages, api_key=self.api_key)
                 supervisor_messages.append(

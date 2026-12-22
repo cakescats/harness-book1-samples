@@ -11,7 +11,7 @@
   "jsonrpc": "2.0",
   "id": 2,
   "method": "session/new",
-  "params": { "cwd": "/home/user/my-project", "mcpServers": [] }
+  "params": { "cwd": "/home/user/app", "mcpServers": [] }
 }
 
 // Агент -> Клиент: идентификатор сессии

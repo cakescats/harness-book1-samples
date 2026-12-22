@@ -18,10 +18,8 @@
   "method": "session/update",
   "params": {
     "sessionId": "session_12345",
-    "update": {
-      "sessionUpdate": "agent_thought_chunk",
-      "content": { "type": "text", "text": "Смотрю на сигнатуру функции..." }
-    }
+    "update": { "sessionUpdate": "agent_thought_chunk",
+      "content": { "type": "text", "text": "Смотрю на сигнатуру функции..." } }
   }
 }
 
@@ -30,9 +28,7 @@
   "method": "session/update",
   "params": {
     "sessionId": "session_12345",
-    "update": {
-      "sessionUpdate": "agent_message_chunk",
-      "content": { "type": "text", "text": "Вынес проверку входных данных в отдельную функцию." }
-    }
+    "update": { "sessionUpdate": "agent_message_chunk",
+      "content": { "type": "text", "text": "Вынес проверку входных данных в отдельную функцию." } }
   }
 }
